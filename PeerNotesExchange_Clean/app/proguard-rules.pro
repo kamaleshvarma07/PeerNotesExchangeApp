@@ -1,0 +1,2 @@
+-keep class com.peernotesexchange.models.** { *; }
+-keep class com.peernotesexchange.database.** { *; }

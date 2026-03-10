@@ -1,0 +1,30 @@
+[
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/activity_home.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/activity_main.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/activity_signup.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/activity_signup.xml"
+    },
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/activity_login.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/item_note.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/item_note.xml"
+    },
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/activity_upload.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/activity_upload.xml"
+    },
+    {
+        "merged": "com.peernotesexchange.app-mergeDebugResources-31:/layout/activity_splash.xml",
+        "source": "com.peernotesexchange.app-main-34:/layout/activity_splash.xml"
+    }
+]

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Brand Colors -->
+    <color name="primary">#5C6BC0</color>
+    <color name="primary_dark">#3949AB</color>
+    <color name="primary_light">#EEF0FD</color>
+    <color name="primary_very_light">#F0F2FF</color>
+    <color name="primary_chip">#E8EAFE</color>
+
+    <!-- Accent -->
+    <color name="accent">#FF7043</color>
+
+    <!-- Backgrounds -->
+    <color name="background">#F5F6FA</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0F2FF</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1D26</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Utility -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="divider_color">#F0F0F5</color>
+    <color name="error_red">#EF4444</color>
+    <color name="success_green">#22C55E</color>
+
+    <!-- Badge colors -->
+    <color name="pdf_color">#F44336</color>
+    <color name="image_color">#4CAF50</color>
+</resources>
